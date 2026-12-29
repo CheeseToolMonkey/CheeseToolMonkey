@@ -26,14 +26,8 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://www.zhaoxingwang.cn/#prob">WIPPO</a></h3>
-      <p><img src="https://img.shields.io/badge/IEEE_TMC-%E5%9C%A8%E5%AE%A1-1d2bd8?style=flat-square" alt="IEEE TMC 在审" /></p>
-      <p>面向卫星辅助高铁网络混合业务调度的 Whittle 启发式近端策略优化。</p>
-      <ul>
-        <li>为可推迟的大流量柔性时限（HVFT）业务引入基于 Whittle 指数思想的<b>释放紧迫度先验</b>，决定“现在发还是再等等”</li>
-        <li>与图强化学习结合，联合决定路径选择、功率分配与业务释放</li>
-        <li>总体平均服务时延 <b>0.0966 s</b>，P95 服务时延 <b>0.2264 s</b>，较 NCMGNN–PPO 分别降低 <b>36.4%</b> 和 <b>58.9%</b></li>
-        <li>20–80 用户的跨规模测试中，平均时延比全部基线低 <b>25.7%</b> 以上</li>
-      </ul>
+      <p><img src="https://img.shields.io/badge/%E5%9C%A8%E5%AE%A1-1d2bd8?style=flat-square" alt="在审" /></p>
+      <p>研究可推迟的大流量业务“现在发还是再等等”：借助 Whittle 指数思想估计释放紧迫度，再与图强化学习结合，联合决定业务释放、路径与功率。</p>
       <p><code>Whittle Index</code> <code>PPO</code> <code>GNN</code> <code>混合业务</code></p>
     </td>
     <td width="50%" valign="top">
