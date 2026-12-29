@@ -10,9 +10,9 @@
 [![深度强化学习](https://img.shields.io/badge/%E6%B7%B1%E5%BA%A6%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0-374151?style=for-the-badge)](https://www.zhaoxingwang.cn/#prob)
 
 > 西安科技大学计算机科学与技术硕士研究生，导师为张婧老师（西安科技大学）与张尧老师（西北工业大学）。  
-> 研究卫星辅助高铁网络的上行混合业务调度：哪些业务可以等、等多久，以及在信息不完整时如何联合决策。
+> 研究卫星辅助高铁网络的混合业务调度
 
-**学术主页：[www.zhaoxingwang.cn](https://www.zhaoxingwang.cn)**　页面上的问答框可以直接提问论文内容
+**学术主页：[www.zhaoxingwang.cn](https://www.zhaoxingwang.cn)**　
 
 </div>
 
@@ -27,7 +27,7 @@
     <td width="50%" valign="top">
       <h3><a href="https://www.zhaoxingwang.cn/#prob">WIPPO</a></h3>
       <p><img src="https://img.shields.io/badge/IEEE_TMC-%E5%9C%A8%E5%AE%A1-1d2bd8?style=flat-square" alt="IEEE TMC 在审" /></p>
-      <p>面向卫星辅助高铁网络混合业务调度的 Whittle 启发式近端策略优化（重点工作）。</p>
+      <p>面向卫星辅助高铁网络混合业务调度的 Whittle 启发式近端策略优化。</p>
       <ul>
         <li>为可推迟的大流量柔性时限（HVFT）业务引入基于 Whittle 指数思想的<b>释放紧迫度先验</b>，决定“现在发还是再等等”</li>
         <li>与图强化学习结合，联合决定路径选择、功率分配与业务释放</li>
@@ -85,10 +85,10 @@
       <p><img src="https://img.shields.io/badge/%E6%A1%8C%E9%9D%A2%E7%A7%91%E7%A0%94%E5%B7%A5%E5%85%B7-Windows%20%E8%AF%95%E7%94%A8%E7%89%88-1d2bd8?style=flat-square" alt="桌面科研工具 Windows 试用版" /></p>
       <p>把管理文献、精读原文和撰写论文放在同一个窗口里的桌面软件，以本地文库为中心，日常阅读不需要网络或账号。与 AI 编程工具协作开发。</p>
       <ul>
-        <li><b>文献与阅读</b>：管理 PDF、BibTeX、RIS 等文献，划词翻译；高亮和批注写入 PDF 副本，另存后可用其他阅读器查看，导入的原件保持不变</li>
-        <li><b>LaTeX 写作</b>：编辑多文件项目，用本机 TeX 编译并预览，双击预览中的正文可定位到对应源码</li>
-        <li><b>Overleaf 协作</b>：通过官方 Git 集成同步，修改不重叠时三方合并，有冲突时由用户逐项选择</li>
-        <li><b>AI 写作辅助</b>：精读论文写法，起草和改写摘要与引言；可接入 DeepSeek、OpenAI 或本机模型，候选稿经用户核对后才写入正文</li>
+        <li><b>文献与阅读</b>：管理 PDF、BibTeX、RIS 等文献，划词翻译</li>
+        <li><b>LaTeX 写作</b>：编辑多文件项目，用本机 TeX 编译并预览</li>
+        <li><b>Overleaf 协作</b>：通过官方 Git 集成同步</li>
+        <li><b>AI 写作辅助</b>：精读论文写法，起草和改写摘要与引言；可接入 DeepSeek、OpenAI 或本机模型</li>
       </ul>
       <p><code>Go</code> <code>JavaScript</code> <code>PDF.js</code> <code>CodeMirror</code> <code>SyncTeX</code> <code>Git</code></p>
     </td>
@@ -121,15 +121,6 @@
   </tr>
 </table>
 
----
-
-## ✦ 论文
-
-- J. Zhang, **Z. Wang**, Y. Zhang, B. Guo. Whittle-Informed Proximal Policy Optimization for Mixed-Traffic Scheduling in Satellite-Assisted High-Speed Railway Networks. *IEEE Transactions on Mobile Computing*, under review.
-- J. Zhang, **Z. Wang**, Y. Zhang, H. Li. Robust PPO Scheduling with Gain Aware Graph Attention Networks for Mixed Traffic Offloading in Satellite Assisted HSR Systems. *China Communications*, accepted.
-- 张婧, **王兆星**（通信作者）, 李洪安, 许宇光. 卫星辅助高铁网络混合业务流量卸载方法. *西安科技大学学报*, 录用.
-
----
 
 <div align="center">
 
