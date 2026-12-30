@@ -1,0 +1,77 @@
+<div align="center">
+
+<img src="media/logo.png" alt="引力轴" width="66">
+
+# 引力轴 · CiteAxis
+
+**从一条连线找到论文，从一张截图写出 LaTeX。**
+
+[**下载安装版**](https://github.com/CheeseToolMonkey/CheeseToolMonkey/raw/refs/heads/main/CiteAxis/downloads/CiteAxis-Personal-1.3.2-x64-Setup.exe)　·　[**下载免安装版**](https://github.com/CheeseToolMonkey/CheeseToolMonkey/raw/refs/heads/main/CiteAxis/downloads/CiteAxis-Personal-1.3.2-x64-Portable.zip)　·　[校验文件](downloads/SHA256SUMS)
+
+<sub>Personal 1.3.2　/　Windows 10、11 x64　/　本地阅读无需登录</sub>
+
+[知识图谱](#知识图谱)　·　[公式转 LaTeX](#公式转-latex)　·　[微信协同](#微信协同)　·　[安装说明](#安装说明)
+
+</div>
+
+## 知识图谱
+
+**记得研究问题，却想不起论文标题？** 在「主题共现」里，点一下「资源分配」和「图强化学习」之间的连线。右侧列出的 3 篇论文都讨论了这两个主题。选中其中一篇，就能回到原文。
+
+[![在知识图谱中放大高铁通信，点选两个主题之间的连线，再查看作者合作。](media/knowledge-map-hd.webp)](media/knowledge-map-hd.webp)
+
+<sub>Windows 实录 · 16 篇示例题录 · 约 14 秒</sub>　[查看共同文献截图](media/topic-evidence.webp)
+
+在「综合图谱」里可以从主题找到作者和论文。切换到「作者合作」，连线显示两位作者一起写过哪些论文。图谱依据本机题录生成，主题共现不代表引用关系。
+
+## 公式转 LaTeX
+
+从 PDF 预览框选两行公式，点击「AI 识别」。对照原式核对下标和转置符号，把代码插入光标位置，再用本机 TeX 编译预览。
+
+[![框选示例公式，回放识别结果，插入 LaTeX 代码并对照原式与排版。](media/formula-to-latex-hd.webp)](media/formula-to-latex-hd.webp)
+
+<sub>Windows 界面实录 · 约 17 秒</sub>　[查看识别窗口](media/formula-dialog-hd.webp)　·　[放大对照原式和排版](media/equation-comparison.webp)
+
+演示中使用已有识别结果，原式和预览均由本机 pdfLaTeX 排版。实际识别需配置支持图片的模型。点击「AI 识别」后，软件会把选区和补充文字发送给你选定的服务。
+
+## 微信协同
+
+电脑不在身边时，在微信小程序里读论文、看图谱，或者记下灵感。绑定后，电脑关机时也可以发送 PDF 和笔记。请在 7 天内打开电脑版联网收取，核对后再确认入库。
+
+<details>
+<summary><b>查看小程序收件箱和首次绑定步骤</b></summary>
+
+<p align="center"><img src="media/phone-inbox.webp" width="288" alt="引力轴小程序收件箱与扫码绑定按钮"></p>
+
+1. 先确认你已获得「引力轴」小程序的使用入口。桌面版可以独立使用，下载安装包不会自动开通小程序。
+2. 在自己的电脑点「手机联动 → 生成绑定码」。按提示选择与 `CiteAxis.exe` 同目录的 `citeSync-WeChat.zip`，由电脑在本机读取公钥。
+3. 在自己的微信中打开小程序，点「扫码绑定」，扫描电脑上的绑定码。保持两端联网，等页面显示绑定成功。
+
+请勿分享绑定码、配对文件或已运行过的程序目录。手机上的 PDF 和灵感保存在手机本地，电脑端文库不会整库自动上传。
+
+</details>
+
+## 安装说明
+
+两种方式任选其一。电脑需要 [Microsoft Edge WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/)。本地文库、PDF 阅读和知识图谱可离线使用，编译 LaTeX 另需本机 TeX 环境。
+
+| Personal 1.3.2 | 如何使用 |
+| --- | --- |
+| [**安装版 · EXE**](https://github.com/CheeseToolMonkey/CheeseToolMonkey/raw/refs/heads/main/CiteAxis/downloads/CiteAxis-Personal-1.3.2-x64-Setup.exe) | 运行安装向导，自选安装目录。首次使用且从未配置微信同步时，询问是否配置过同步请选「否」，再确认创建新身份。 |
+| [**免安装版 · ZIP**](https://github.com/CheeseToolMonkey/CheeseToolMonkey/raw/refs/heads/main/CiteAxis/downloads/CiteAxis-Personal-1.3.2-x64-Portable.zip) | 完整解压到新的可写目录，保留空的 `Library` 文件夹，运行 `CiteAxis.exe`。开机后请手动启动。 |
+
+**已有文库或微信绑定？** 先退出程序和托盘，备份原目录和实际文库，保留 `Library`、`CiteAxis.pair`、`citeSync-WeChat.zip` 和手机本地数据。已有可用的 1.3.2 Personal 无需重装。升级时沿用原目录和身份，遇到找不到原配对文件的提示请先取消，找回备份。
+
+<details>
+<summary><b>校验下载文件</b>　SHA-256</summary>
+
+此公开分发包仅含桌面客户端及运行资源，未附带云函数部署包和微信小程序工程。安装程序未进行代码签名。请对照本页的[校验文件](downloads/SHA256SUMS)，校验不一致时不要运行。
+
+在下载目录打开 PowerShell，按你下载的文件选择一条命令。
+
+```powershell
+Get-FileHash .\CiteAxis-Personal-1.3.2-x64-Setup.exe -Algorithm SHA256
+Get-FileHash .\CiteAxis-Personal-1.3.2-x64-Portable.zip -Algorithm SHA256
+```
+
+</details>

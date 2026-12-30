@@ -76,6 +76,7 @@
   <tr>
     <td valign="top">
       <h3>CiteAxis · 引力轴</h3>
+      <p><a href="https://github.com/CheeseToolMonkey/CheeseToolMonkey/tree/main/CiteAxis#readme"><b>查看演示与安装说明</b></a>　·　<a href="https://github.com/CheeseToolMonkey/CheeseToolMonkey/raw/refs/heads/main/CiteAxis/downloads/CiteAxis-Personal-1.3.2-x64-Setup.exe">下载 Windows 安装版</a>　·　<a href="https://github.com/CheeseToolMonkey/CheeseToolMonkey/raw/refs/heads/main/CiteAxis/downloads/CiteAxis-Personal-1.3.2-x64-Portable.zip">免安装版</a></p>
       <p>在一个 Windows 窗口里管理文献、精读 PDF、撰写论文。本地阅读无需联网或登录。与 AI 编程工具协作开发。</p>
       <ul>
         <li><b>文献与阅读</b>　导入 PDF、BibTeX 和 RIS，划词翻译，用知识图谱查找相关论文。</li>
