@@ -72,22 +72,31 @@
 
 ## ✦ 软件项目
 
-<table>
-  <tr>
-    <td valign="top">
-      <h3>CiteAxis · 引文轴</h3>
-      <p><img src="https://img.shields.io/badge/%E6%A1%8C%E9%9D%A2%E7%A7%91%E7%A0%94%E5%B7%A5%E5%85%B7-Windows%20%E8%AF%95%E7%94%A8%E7%89%88-1d2bd8?style=flat-square" alt="桌面科研工具 Windows 试用版" /></p>
-      <p>把管理文献、精读原文和撰写论文放在同一个窗口里的桌面软件，以本地文库为中心，日常阅读不需要网络或账号。与 AI 编程工具协作开发。</p>
-      <ul>
-        <li><b>文献与阅读</b>：管理 PDF、BibTeX、RIS 等文献，划词翻译</li>
-        <li><b>LaTeX 写作</b>：编辑多文件项目，用本机 TeX 编译并预览</li>
-        <li><b>Overleaf 协作</b>：通过官方 Git 集成同步</li>
-        <li><b>AI 写作辅助</b>：精读论文写法，起草和改写摘要与引言；可接入 DeepSeek、OpenAI 或本机模型</li>
-      </ul>
-      <p><code>Go</code> <code>JavaScript</code> <code>PDF.js</code> <code>CodeMirror</code> <code>SyncTeX</code> <code>Git</code></p>
-    </td>
-  </tr>
-</table>
+### 引力轴 · CiteAxis
+
+**有时记得一篇论文讲了什么，却怎么也想不起它的标题。**
+
+做高铁通信研究时，我常常想按研究问题找论文，读到关键推导时又想顺手把公式写进笔记。于是我把本地文库、PDF 阅读器和 LaTeX 编辑器放进同一个 Windows 窗口，做成了「引力轴」。
+
+#### 01　点一条线，找到两组论文的交集
+
+哪些论文同时讨论了资源分配和图强化学习？在这套 16 篇文献的示例库里，切到「主题共现」，点一下「资源分配」和「图强化学习」之间的线，右边就列出了同时涉及两者的 **3 篇论文**。
+
+[![引力轴知识图谱实录，放大图谱、选中研究主题、查看连线依据和作者合作网络](https://raw.githubusercontent.com/CheeseToolMonkey/CheeseToolMonkey/main/docs/showcase/knowledge-map.gif)](https://github.com/CheeseToolMonkey/CheeseToolMonkey/blob/main/docs/showcase/knowledge-map.gif)
+
+#### 02　框选原式，带着上下标写进 LaTeX
+
+从 PDF 预览里框选公式，核对识别出的代码，再插入光标所在的位置。编译后，原式和排版结果可以放在一起逐项核对。
+
+[![引力轴公式转 LaTeX 界面实录，框选、回放已有识别结果、插入代码并对照编译预览](https://raw.githubusercontent.com/CheeseToolMonkey/CheeseToolMonkey/main/docs/showcase/formula-to-latex.gif)](https://github.com/CheeseToolMonkey/CheeseToolMonkey/blob/main/docs/showcase/formula-to-latex.gif)
+
+<sub>Personal 1.3.2 · Windows 界面实录。图谱使用示例题录，公式识别回放已有结果，排版示例由本机 pdfLaTeX 编译。</sub>
+
+在电脑上，可以批量整理题录、划词翻译、批注 PDF，通过 Git 与 Overleaf 同步。在微信小程序里，可以读论文、查看图谱、记录灵感，用自己的微信绑定自己的电脑。
+
+与 AI 编程工具协作开发。项目仓库目前为私有，点击上方动图可查看大图。
+
+`Go`　`JavaScript`　`PDF.js`　`CodeMirror`　`SyncTeX`　`微信小程序`
 
 ---
 
