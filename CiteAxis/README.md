@@ -6,9 +6,9 @@
 
 **从一条连线找到论文，从一张截图写出 LaTeX。**
 
-[**下载安装版**](https://github.com/CheeseToolMonkey/CheeseToolMonkey/raw/refs/heads/main/CiteAxis/downloads/CiteAxis-Personal-1.3.2-x64-Setup.exe)　·　[**下载免安装版**](https://github.com/CheeseToolMonkey/CheeseToolMonkey/raw/refs/heads/main/CiteAxis/downloads/CiteAxis-Personal-1.3.2-x64-Portable.zip)　·　[校验文件](downloads/SHA256SUMS)
+[**下载安装版**](https://github.com/CheeseToolMonkey/CheeseToolMonkey/raw/refs/heads/main/CiteAxis/downloads/CiteAxis-Personal-1.3.3-x64-Setup.exe)　·　[**下载免安装版**](https://github.com/CheeseToolMonkey/CheeseToolMonkey/raw/refs/heads/main/CiteAxis/downloads/CiteAxis-Personal-1.3.3-x64-Portable.zip)　·　[校验文件](downloads/SHA256SUMS)
 
-<sub>Personal 1.3.2　/　Windows 10、11 x64　/　本地阅读无需登录</sub>
+<sub>Personal 1.3.3　/　Windows 10、11 x64　/　本地阅读无需登录</sub>
 
 [知识图谱](#知识图谱)　·　[公式转 LaTeX](#公式转-latex)　·　[微信协同](#微信协同)　·　[安装说明](#安装说明)
 
@@ -51,16 +51,24 @@
 
 </details>
 
+## 1.3.3 · 右键删除与恢复
+
+- **文献 PDF**　在文献列表右键目标行，选择「删除文献」并确认。文献、PDF、笔记和标注一起进入文献回收站。要找回时，在左侧「回收站」右键选择「恢复文献」。
+- **LaTeX 项目**　在项目列表右键选择「删除项目」。从项目列表上方的「回收站」恢复，源码、图片和编译设置一并保留。回收项目仍占用磁盘空间，随文库备份，Overleaf 远端项目保持不变。
+- **键盘操作**　选中目标行后按 `Shift + F10`，确认前可按 `Esc` 取消。保存期间请等操作完成。
+
+单独删除项目内的文件会自动保存，文件无法从项目回收站恢复。文献回收站中的「彻底删除」也无法撤销。
+
 ## 安装说明
 
 两种方式任选其一。电脑需要 [Microsoft Edge WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/)。本地文库、PDF 阅读和知识图谱可离线使用，编译 LaTeX 另需本机 TeX 环境。
 
-| Personal 1.3.2 | 如何使用 |
+| Personal 1.3.3 | 如何使用 |
 | --- | --- |
-| [**安装版 · EXE**](https://github.com/CheeseToolMonkey/CheeseToolMonkey/raw/refs/heads/main/CiteAxis/downloads/CiteAxis-Personal-1.3.2-x64-Setup.exe) | 运行安装向导，自选安装目录。首次使用且从未配置微信同步时，询问是否配置过同步请选「否」，再确认创建新身份。 |
-| [**免安装版 · ZIP**](https://github.com/CheeseToolMonkey/CheeseToolMonkey/raw/refs/heads/main/CiteAxis/downloads/CiteAxis-Personal-1.3.2-x64-Portable.zip) | 完整解压到新的可写目录，保留空的 `Library` 文件夹，运行 `CiteAxis.exe`。开机后请手动启动。 |
+| [**安装版 · EXE**](https://github.com/CheeseToolMonkey/CheeseToolMonkey/raw/refs/heads/main/CiteAxis/downloads/CiteAxis-Personal-1.3.3-x64-Setup.exe) | 运行安装向导，自选安装目录。首次使用且从未配置微信同步时，询问是否配置过同步请选「否」，再确认创建新身份。 |
+| [**免安装版 · ZIP**](https://github.com/CheeseToolMonkey/CheeseToolMonkey/raw/refs/heads/main/CiteAxis/downloads/CiteAxis-Personal-1.3.3-x64-Portable.zip) | 完整解压到新的可写目录，保留空的 `Library` 文件夹，运行 `CiteAxis.exe`。开机后请手动启动。 |
 
-**已有文库或微信绑定？** 先退出程序和托盘，备份原目录和实际文库，保留 `Library`、`CiteAxis.pair`、`citeSync-WeChat.zip` 和手机本地数据。已有可用的 1.3.2 Personal 无需重装。升级时沿用原目录和身份，遇到找不到原配对文件的提示请先取消，找回备份。
+**已有文库或微信绑定？** 升级前退出程序和托盘，备份原目录及实际文库，保留 `Library`、`CiteAxis.pair`、`citeSync-WeChat.zip`、已有的 `WeChat.png` 和手机本地数据。安装版沿用原安装目录。免安装版先复制原目录，在副本中仅替换 `CiteAxis.exe`、`Resources` 和 `Licenses`，保留自己的文库与配对文件。只运行一个副本。正常配对无需重绑，原有多人服务无需重新部署。 找不到原配对文件时，请先取消并找回备份。
 
 <details>
 <summary><b>校验下载文件</b>　SHA-256</summary>
@@ -70,8 +78,8 @@
 在下载目录打开 PowerShell，按你下载的文件选择一条命令。
 
 ```powershell
-Get-FileHash .\CiteAxis-Personal-1.3.2-x64-Setup.exe -Algorithm SHA256
-Get-FileHash .\CiteAxis-Personal-1.3.2-x64-Portable.zip -Algorithm SHA256
+Get-FileHash .\CiteAxis-Personal-1.3.3-x64-Setup.exe -Algorithm SHA256
+Get-FileHash .\CiteAxis-Personal-1.3.3-x64-Portable.zip -Algorithm SHA256
 ```
 
 </details>
