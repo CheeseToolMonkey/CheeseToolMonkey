@@ -75,12 +75,12 @@
 <table>
   <tr>
     <td valign="top">
-      <h3>CiteAxis · 引力轴 <small>1.3.4</small></h3>
-      <p><a href="https://github.com/CheeseToolMonkey/CheeseToolMonkey/tree/main/CiteAxis#readme"><b>查看演示与安装说明</b></a>　·　<a href="https://github.com/CheeseToolMonkey/CheeseToolMonkey/raw/refs/heads/main/CiteAxis/downloads/CiteAxis-Personal-1.3.4-x64-Setup.exe">下载 Windows 安装版</a>　·　<a href="https://github.com/CheeseToolMonkey/CheeseToolMonkey/raw/refs/heads/main/CiteAxis/downloads/CiteAxis-Personal-1.3.4-x64-Portable.zip">免安装版</a></p>
-      <p>在一个 Windows 窗口里管理文献、精读 PDF、撰写论文。本地阅读无需联网或登录。与 AI 编程工具协作开发。</p>
+      <h3>CiteAxisAssistant · CAA <small>1.3.4</small></h3>
+      <p><a href="https://github.com/CheeseToolMonkey/CheeseToolMonkey/tree/main/CiteAxis#readme"><b>查看演示与安装说明</b></a>　·　<a href="https://github.com/CheeseToolMonkey/CheeseToolMonkey/raw/refs/heads/main/CiteAxis/downloads/CiteAxisAssistant-1.3.4-x64-Setup.exe">下载 Windows 安装版</a>　·　<a href="https://github.com/CheeseToolMonkey/CheeseToolMonkey/raw/refs/heads/main/CiteAxis/downloads/CiteAxisAssistant-1.3.4-x64-Portable.zip">免安装版</a></p>
+      <p>从知识图谱找到值得一起读的论文，把 PDF 里的公式转成 LaTeX，接着写进自己的稿件。文库保存在本机，离线也能读。</p>
       <ul>
         <li><b>文献与阅读</b>　导入 PDF、BibTeX 和 RIS，划词翻译，用知识图谱查找相关论文。</li>
-        <li><b>手机协同</b>　用微信小程序扫码绑定自己的电脑，在手机上读论文、看图谱、记灵感。电脑关机时也能发送 PDF 和笔记，开机后打开引力轴即可收取。</li>
+        <li><b>手机协同</b>　用微信绑定自己的电脑，右键把选中的论文发到手机。路上读 PDF、看图谱、记灵感，回到电脑再手动收取。</li>
         <li><b>LaTeX 写作</b>　编辑多文件项目，识别公式，用本机 TeX 编译并预览。</li>
         <li><b>Overleaf 协作</b>　通过官方 Git 集成同步项目。</li>
         <li><b>AI 写作辅助</b>　辅助起草和修改摘要、引言，可接入 DeepSeek、OpenAI 或本机模型。</li>
@@ -129,7 +129,7 @@
 ![Stable-Baselines3](https://img.shields.io/badge/Stable--Baselines3-4B5563?style=flat-square) 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-**软件开发（CiteAxis 所用）**
+**软件开发（CiteAxisAssistant 所用）**
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) 

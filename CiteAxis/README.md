@@ -1,18 +1,22 @@
 <div align="center">
 
-<img src="media/logo.png" alt="引力轴" width="66">
+<img src="media/logo.png" alt="CiteAxisAssistant" width="66">
 
-# 引力轴 · CiteAxis
+# CiteAxisAssistant · CAA
 
 **从一条连线找到论文，从一张截图写出 LaTeX。**
 
-[**下载安装版**](https://github.com/CheeseToolMonkey/CheeseToolMonkey/raw/refs/heads/main/CiteAxis/downloads/CiteAxis-Personal-1.3.4-x64-Setup.exe)　·　[**下载免安装版**](https://github.com/CheeseToolMonkey/CheeseToolMonkey/raw/refs/heads/main/CiteAxis/downloads/CiteAxis-Personal-1.3.4-x64-Portable.zip)　·　[校验文件](downloads/SHA256SUMS)
+在电脑上选好论文，带到手机上读。下次打开电脑，收回和原文放在一起的阅读灵感。
 
-<sub>Personal 1.3.4　/　Windows 10、11 x64　/　本地阅读无需登录</sub>
+[**下载安装版**](https://github.com/CheeseToolMonkey/CheeseToolMonkey/raw/refs/heads/main/CiteAxis/downloads/CiteAxisAssistant-1.3.4-x64-Setup.exe)　·　[**下载免安装版**](https://github.com/CheeseToolMonkey/CheeseToolMonkey/raw/refs/heads/main/CiteAxis/downloads/CiteAxisAssistant-1.3.4-x64-Portable.zip)　·　[校验文件](downloads/SHA256SUMS)
+
+<sub>CAA 1.3.4　/　Windows 10、11 x64　/　本地阅读无需登录</sub>
 
 [知识图谱](#知识图谱)　·　[公式转 LaTeX](#公式转-latex)　·　[微信协同](#微信协同)　·　[安装说明](#安装说明)
 
 </div>
+
+<sub>下方实录取自早期版本，界面名称可能不同。当前下载均为 CiteAxisAssistant 1.3.4。</sub>
 
 ## 知识图谱
 
@@ -36,18 +40,25 @@
 
 ## 微信协同
 
-电脑不在身边时，在微信小程序里读论文、看图谱，或者记下灵感。绑定后，电脑关机时也可以发送 PDF 和笔记。请在 7 天内打开电脑版联网收取，核对后再确认入库。
+用自己的微信绑定电脑后，两端都由你手动发起同步。**右键选择要读的论文，无需导出 BibTeX 或上传整个文库。** 手机上的 PDF 和灵感可以离线保留。
+
+| 方向 | 发送 | 接收 |
+| --- | --- | --- |
+| 电脑 → 手机 | 右键选中的文献，点「传输到手机」。首次先选「仅发送题录」，手机收取后再发原始 PDF。 | 在小程序收件箱点「同步数据」，到「我的文库」打开 PDF、查看图谱或记灵感。 |
+| 手机 → 电脑 | 从微信聊天选 PDF 或写下想法，加入待同步后，在收件箱点「同步数据」。 | 在「手机联动」中点「同步数据」，核对内容后确认入库。 |
+
+每份原始 PDF 最多 20 MB。电脑关机时也能从手机投递，请在 7 天内手动收取。传输的是原始文件，电脑上另外添加的批注不会合并进去。
 
 <details>
-<summary><b>查看小程序收件箱和首次绑定步骤</b></summary>
+<summary><b>首次扫码绑定</b></summary>
 
-<p align="center"><img src="media/phone-inbox.webp" width="288" alt="引力轴小程序收件箱与扫码绑定按钮"></p>
+<p align="center"><img src="media/phone-inbox.webp" width="288" alt="微信小程序收件箱与扫码绑定按钮"></p>
 
-1. 先确认你已获得「引力轴」小程序的使用入口。桌面版可以独立使用，下载安装包不会自动开通小程序。
-2. 在自己的电脑点「手机联动 → 生成绑定码」。按提示选择与 `CiteAxis.exe` 同目录的 `citeSync-WeChat.zip`，由电脑在本机读取公钥。
-3. 在自己的微信中打开小程序，点「扫码绑定」，扫描电脑上的绑定码。保持两端联网，等页面显示绑定成功。
+1. 手机协同需要可用的小程序入口，下载安装包不会自动获得小程序使用资格。桌面文库可以独立使用。
+2. 在电脑点「手机联动 → 生成绑定码」。如有提示，选择与 `CiteAxis.exe` 同目录的 `citeSync-WeChat.zip`，仅供本机读取公钥。
+3. 用自己的微信打开小程序，点「扫码绑定」，扫描电脑上的绑定码。保持两端在线直到绑定成功。已有配对可直接手动同步。
 
-请勿分享绑定码、配对文件或已运行过的程序目录。手机上的 PDF 和灵感保存在手机本地，电脑端文库不会整库自动上传。
+请勿分享绑定码、配对文件或运行过的程序目录。普通用户无需部署云函数。
 
 </details>
 
@@ -64,12 +75,15 @@
 
 两种方式任选其一。电脑需要 [Microsoft Edge WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/)。本地文库、PDF 阅读和知识图谱可离线使用，编译 LaTeX 另需本机 TeX 环境。
 
-| Personal 1.3.4 | 如何使用 |
+| CAA 1.3.4 | 如何使用 |
 | --- | --- |
-| [**安装版 · EXE**](https://github.com/CheeseToolMonkey/CheeseToolMonkey/raw/refs/heads/main/CiteAxis/downloads/CiteAxis-Personal-1.3.4-x64-Setup.exe) | 运行安装向导，自选安装目录。首次使用且从未配置微信同步时，询问是否配置过同步请选「否」，再确认创建新身份。 |
-| [**免安装版 · ZIP**](https://github.com/CheeseToolMonkey/CheeseToolMonkey/raw/refs/heads/main/CiteAxis/downloads/CiteAxis-Personal-1.3.4-x64-Portable.zip) | 完整解压到新的可写目录，保留空的 `Library` 文件夹，运行 `CiteAxis.exe`。开机后请手动启动。 |
+| [**安装版 · EXE**](https://github.com/CheeseToolMonkey/CheeseToolMonkey/raw/refs/heads/main/CiteAxis/downloads/CiteAxisAssistant-1.3.4-x64-Setup.exe) | 推荐日常使用。选「常规安装或升级」，自选安装目录。仅剩文库时可从 Library 恢复。 |
+| [**免安装版 · ZIP**](https://github.com/CheeseToolMonkey/CheeseToolMonkey/raw/refs/heads/main/CiteAxis/downloads/CiteAxisAssistant-1.3.4-x64-Portable.zip) | 完整解压到可写目录，打开 `CiteAxisAssistant-1.3.4`，双击 `CiteAxis.exe`。不要单独运行引擎。 |
 
-**已有文库或微信绑定？** 升级前退出程序和托盘，备份原目录及实际文库，保留 `Library`、`CiteAxis.pair`、`citeSync-WeChat.zip`、已有的 `WeChat.png` 和手机本地数据。安装版沿用原安装目录。免安装版先复制原目录，在副本中复制新版 `CiteAxis.exe`、`CiteAxis.Engine.exe`、`Resources` 和 `Licenses`，只启动 `CiteAxis.exe`，保留自己的文库与配对文件。只运行一个副本。正常配对无需重绑，原有多人服务无需重新部署。 找不到原配对文件时，请先取消并找回备份。
+**升级前先退出程序和托盘，备份整个原目录与实际文库。** 保留 `Library`、`CiteAxis.pair`、`citeSync-WeChat.zip`、已有的 `CiteAxis.upload`、`WeChat.png` 和手机本地数据。
+
+- **仍有原目录**　安装版沿用原安装目录。免安装版先复制整个旧目录，在副本里只更新 `CiteAxis.exe`、`CiteAxis.Engine.exe`、`Resources`、`Licenses`。一次只运行一个副本。
+- **只剩 Library**　使用安装版的「从 Library 恢复（仅剩文库）」，选原 `Library` 文件夹，再选另一个空目录。恢复只复制文库，无法找回原电脑身份。先核对论文、PDF 和灵感，再处理配对。保留原备份。
 
 <details>
 <summary><b>校验下载文件</b>　SHA-256</summary>
@@ -79,8 +93,8 @@
 在下载目录打开 PowerShell，按你下载的文件选择一条命令。
 
 ```powershell
-Get-FileHash .\CiteAxis-Personal-1.3.4-x64-Setup.exe -Algorithm SHA256
-Get-FileHash .\CiteAxis-Personal-1.3.4-x64-Portable.zip -Algorithm SHA256
+Get-FileHash .\CiteAxisAssistant-1.3.4-x64-Setup.exe -Algorithm SHA256
+Get-FileHash .\CiteAxisAssistant-1.3.4-x64-Portable.zip -Algorithm SHA256
 ```
 
 </details>
